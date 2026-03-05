@@ -5,6 +5,7 @@
 #include <iterator>
 #include <numeric>
 #include <cassert>
+#include <array>
 
 #include "JustInterp/Utils.hpp"
 #include "JustInterp/LinearInterpolator.hpp"
